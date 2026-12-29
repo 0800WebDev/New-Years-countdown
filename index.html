@@ -86,16 +86,21 @@ i {
 
         let timer;
 
+        function happyNewYear() {
+                clearInterval(timer);
+                countdown.style.fontSize = "40px";
+                countdown.style.top = "25%";
+                countdown.innerHTML = 'Happy New Year!';
+                new Audio("https://0800webdev.github.io/New-Years-countdown/audio/freesound_community-firework-show-short-64657.mp3").play();
+                fireworks.start();
+        }
+      
         function showRemaining() {
             const now = new Date();
             const distance = end - now;
 
             if (distance <= 0) {
-                clearInterval(timer);
-                countdown.style.fontSize = "40px";
-                countdown.style.top = "25%";
-                countdown.innerHTML = 'Happy New Year!';
-                fireworks.start();
+                happyNewYear()
                 return;
             }
 
