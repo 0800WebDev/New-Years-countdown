@@ -1,6 +1,8 @@
 const sounds = [
     "https://0800webdev.github.io/New-Years-countdown/audio/starostin-new-year-new-year-music-647714.mp3",
-    "https://0800webdev.github.io/New-Years-countdown/audio/starostin-new-year-new-year-music-654071.mp3"
+    "https://0800webdev.github.io/New-Years-countdown/audio/starostin-new-year-new-year-music-654071.mp3",
+    "https://0800webdev.github.io/New-Years-countdown/audio/tatamusic-new-year-new-year-music-644885.mp3",
+    "https://0800webdev.github.io/New-Years-countdown/audio/tatamusic-new-year-new-year-music-656111.mp3"
 ];
 
 let currentSound = 0;
