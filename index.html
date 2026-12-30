@@ -80,7 +80,8 @@ i {
     delay: { min: 10, max: 15 }
 });
        
-        const end = new Date('January 1, 2027 00:00:00');
+       // const end = new Date('January 1, 2027 00:00:00');
+        const end = new Date(`January 1, ${new Date().getFullYear() + 1} 00:00:00`);
 
         const _second = 1000;
         const _minute = _second * 60;
